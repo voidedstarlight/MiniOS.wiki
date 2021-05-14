@@ -1,2 +1,7 @@
-# Welcome to the SimplifycOS wiki!
-## Work in progess
+# The SimplifycOS Wiki
+## Main Window
+## Applications
+### Browser Application
+### Terminal Application
+### Calculator Application
+### Text Edit Application
