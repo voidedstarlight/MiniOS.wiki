@@ -1,4 +1,5 @@
 # The SimplifycOS Wiki
+# **Work in progress**
 ## Main Window
 ## Applications
 ### Browser Application
