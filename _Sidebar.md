@@ -1,1 +1,1 @@
-🔗 <https://DanielMiao1.github.io/SimplifycOS>
+<https://DanielMiao1.github.io/SimplifycOS>
