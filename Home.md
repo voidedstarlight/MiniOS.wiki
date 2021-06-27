@@ -1,2 +1,2 @@
-# The SimplifycOS Wiki
+# The MiniOS Wiki
 # **Work in progress**
